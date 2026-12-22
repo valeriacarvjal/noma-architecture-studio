@@ -21,6 +21,7 @@ New Folder/
 # Archivos temporales
 *.log
 .DS_Store
-Thumbs.dbskills-lock.json
+Thumbs.db
 
 skills-lock.json
+.vercel
