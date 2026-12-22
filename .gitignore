@@ -1,0 +1,24 @@
+# Dependencias y compilación
+node_modules/
+dist/
+.vercel/
+
+# Archivos originales y experimentos 3D
+source-assets/
+New Folder/
+*.blend
+*.blend[0-9]*
+
+# Configuración local
+.agents/
+.claude/
+.vscode/
+.env
+.env.*
+!.env.example
+*.local
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.dbskills-lock.json

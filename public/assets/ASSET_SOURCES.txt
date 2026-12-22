@@ -1,0 +1,19 @@
+NOMA architectural visualization assets
+
+All downloaded Poly Haven textures, HDRI and models listed below are licensed CC0 1.0:
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Poly Haven
+- Concrete Wall 009, 1K PBR maps: https://polyhaven.com/a/concrete_wall_009
+- Marble 01, 1K PBR maps: https://polyhaven.com/a/marble_01
+- Wood Floor, 1K PBR maps: https://polyhaven.com/a/wood_floor
+- Photo Studio 01, 1K HDRI: https://polyhaven.com/a/photo_studio_01
+- Modern Arm Chair 01, 1K glTF: https://polyhaven.com/a/modern_arm_chair_01
+- Potted Plant 02, 1K glTF: https://polyhaven.com/a/potted_plant_02
+
+AmbientCG assets are licensed CC0 1.0:
+https://docs.ambientcg.com/license/
+
+- Travertine 001, 1K JPG PBR maps: https://ambientcg.com/view?id=Travertine001
+- Metal 012, 1K JPG PBR maps: https://ambientcg.com/view?id=Metal012
