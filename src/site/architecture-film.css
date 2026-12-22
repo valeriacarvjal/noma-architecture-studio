@@ -1,11 +1,11 @@
-.architecture-film {
+﻿.architecture-film {
   padding: clamp(36px, 5vw, 80px) var(--site-gutter, 24px) clamp(72px, 9vw, 128px);
   color: var(--charcoal, #171717);
   background: var(--ivory, #ede9e0);
 }
 
 .architecture-film__inner {
-  width: min(100%, 1220px);
+  width: min(100%, 960px, 93svh);
   margin-inline: auto;
 }
 
@@ -182,3 +182,4 @@
     transform: translate(-50%, -50%);
   }
 }
+
