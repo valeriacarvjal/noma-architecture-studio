@@ -4,6 +4,7 @@ import { MaterialsSection } from './MaterialsSection.jsx'
 import { ProjectsSection } from './ProjectsSection.jsx'
 import { SiteFooter } from './SiteFooter.jsx'
 import { StudioPhilosophy } from './StudioPhilosophy.jsx'
+import { ArchitectureFilm } from './ArchitectureFilm.jsx'
 
 export function HomePage() {
   return (
@@ -12,6 +13,7 @@ export function HomePage() {
         <section id="studio" data-site-section aria-label="00 — Studio">
           <ArchitectureExperience />
           <StudioPhilosophy />
+          <ArchitectureFilm />
         </section>
         <ProjectsSection />
         <MaterialsSection />
